@@ -14,5 +14,5 @@ For Details on the Gemini Project Computable Care Guidelines please see the foll
 CCGs is a Gemini Project. For more information see: [Project Gemini (HL7 & IHE Collaboration) ](https://confluence.hl7.org/display/GP/Project+Gemini)
 
 Details on mCODE and CodeX can be found below: 
-* [mCODE Implementation Guide](https://hl7.org/fhir/us/mcode/STU1/)
-* [Common oncology data elements eXtensions](https://www.hl7.org/codex/)
+* [mCODE Implementation Guide](http://hl7.org/fhir/us/mcode/)
+* [Common oncology data elements eXtensions](https://confluence.hl7.org/display/COD/CodeX+home)

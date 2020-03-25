@@ -6,12 +6,12 @@ Information on the Lung CCG can be found here: [Lung CCG](https://simplifier.net
 [Lung CCG Implementation Guide ](https://simplifier.net/guide/lungcancerdiagnosiscomputablecareguidline/introduction)
 
 For Details on the Gemini Project Computable Care Guidelines please see the following links: 
-*[CCG Explainer Video](https://vimeo.com/356829962) 
-*[FHIR Clinical Guidelines](http://hl7.org/fhir/uv/cpg/2019Sep/)
-*[IHE Computable Care Guidelines](https://wiki.ihe.net/index.php/Computable_Care_Guidelines)
+* [CCG Explainer Video](https://vimeo.com/356829962) 
+* [FHIR Clinical Guidelines](http://hl7.org/fhir/uv/cpg/2019Sep/)
+* [IHE Computable Care Guidelines](https://wiki.ihe.net/index.php/Computable_Care_Guidelines)
 
 CCGs is a Gemini Project. For more information see: [Project Gemini (HL7 & IHE Collaboration) ](https://confluence.hl7.org/display/GP/Project+Gemini)
 
 Details on mCODE and CodeX can be found below: 
-*[mCODE Implementation Guide](https://hl7.org/fhir/us/mcode/STU1/)
-*[Common oncology data elements eXtensions](https://www.hl7.org/codex/)
+* [mCODE Implementation Guide](https://hl7.org/fhir/us/mcode/STU1/)
+* [Common oncology data elements eXtensions](https://www.hl7.org/codex/)

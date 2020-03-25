@@ -2,7 +2,8 @@ Welcome to the Lung-CCG wiki!
 
 This project is aimed at aligning the Lung Computable Care Guideline (CCG) with minimal Common Oconology Data Elements (mCODE)
 
-Information on the Lung CCG can be found here: [Lung CCG](https://simplifier.net/lungcancerdiagnosiscomputablecareguideline)
+Information on the Lung CCG can be found here: [Lung CCG Simplifier Site](https://simplifier.net/lungcancerdiagnosiscomputablecareguideline)
+
 [Lung CCG Implementation Guide ](https://simplifier.net/guide/lungcancerdiagnosiscomputablecareguidline/introduction)
 
 For Details on the Gemini Project Computable Care Guidelines please see the following links: 
